@@ -1,4 +1,4 @@
-/* German information pages. The invitation and Italian landing page use styles.css. */
+/* Shared German and Italian information pages. The invitation uses styles.css. */
 .information-document { min-width: 0; }
 
 .information-page {
@@ -76,6 +76,7 @@
   justify-content: space-between;
   gap: 2rem;
 }
+.site-header--centered .site-header__inner { justify-content: center; }
 .mobile-event-details {
   display: grid;
   justify-items: center;
@@ -228,6 +229,7 @@
   border-radius: 0.25rem;
   background: var(--color-page-surface);
 }
+.section-nav--three { --nav-columns: 3; }
 .section-nav ul {
   display: grid;
   grid-template-columns: repeat(var(--nav-columns, 4), minmax(0, 1fr));
